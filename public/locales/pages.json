@@ -1,0 +1,35 @@
+{
+  "pages": {
+    "en": {
+      "Abgesagt": "Cancelled",
+      "Aktuell keine Buchung — frei.": "No booking currently — available.",
+      "Alles bezahlt": "All Paid",
+      "Alles bezahlt — nächste Buchung: {0}, {1}": "All paid — next booking: {0}, {1}",
+      "Alles bezahlt.": "All paid.",
+      "Als Nächstes belegt {0} den Raum „{1}“ — {2}.": "Next, {0} will occupy room \"{1}\" — {2}.",
+      "Belegt": "Occupied",
+      "Belegung je Raum": "Occupancy by Room",
+      "Bezahlt": "Paid",
+      "Buchung absagen": "Cancel Booking",
+      "Hausverwaltung": "Property Management",
+      "Keine kommenden Buchungen — {0} sind frei.": "No upcoming bookings — {0} are available.",
+      "Kommende Buchungen": "Upcoming Bookings",
+      "Lageplan": "Site Plan",
+      "Lege zuerst deine Räume an, dann können Buchungen eingehen.": "Create your rooms first, then bookings can come in.",
+      "Neue Buchung": "New Booking",
+      "Offene Miete": "Outstanding Rent",
+      "Offene Zahlung": "Outstanding Payment",
+      "Ohne Name": "No Name",
+      "Ohne Raum": "No Room",
+      "Passend für": "Suitable for",
+      "Raum": "Room",
+      "Raumtafel": "Room Board",
+      "Stunden": "Hours",
+      "Tafel ohne Menü öffnen": "Open Board Without Menu",
+      "Zahlung erfassen": "Record Payment",
+      "Zuletzt gereinigt": "Last Cleaned",
+      "{0} pro Stunde": "{0} per hour"
+    }
+  },
+  "v": 1
+}
